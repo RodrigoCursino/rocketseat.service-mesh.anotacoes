@@ -1,7 +1,3 @@
-Aqui estão **anotações organizadas e claras** com base na descrição do vídeo sobre **Sidecar em Service Mesh**, prontas para consulta futura:
-
----
-
 # 📘 Anotações – Conceito de Sidecar no Service Mesh
 
 ## 🎯 O que é um Sidecar?

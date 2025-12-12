@@ -1,7 +1,3 @@
-Aqui estão **anotações organizadas, claras e diretas** baseadas na transcrição — prontas para consulta posterior:
-
----
-
 # 📘 Anotações — Gerenciamento do Istio e Sidecar no Kubernetes
 
 ## 🎯 Visão Geral
